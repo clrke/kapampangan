@@ -24,7 +24,7 @@
           "en": "How good you are!"
         }
       ],
-      "notes": "Absolutive (ang-set) 2nd-person singular enclitic pronoun. Attaches after the predicate. Equivalent to Tagalog 'ka' (post-verbal position) / 'ikaw' (sentence-initial). Do not confuse with the ligature 'ka-' prefix."
+      "notes": "Absolutive (ang-set) 2nd-person singular enclitic pronoun. Attaches after the predicate. Inherited from Proto-Malayo-Polynesian *ka (2sg subject pronoun) — cognate with Tagalog 'ka', Cebuano 'ka', Ilocano '-ka', not borrowed from Tagalog. Attested in Bergaño's 1732 Vocabulario de la lengua Pampanga ('Bisa ca, do you like'). Do not confuse with the ligature 'ka-' prefix."
     },
     {
       "id": "gram-kayu",
@@ -50,7 +50,7 @@
           "en": "You (all) go to the market now."
         }
       ],
-      "notes": "Absolutive (ang-set) 2nd-person plural pronoun. Also used as a polite/respectful singular when addressing elders or people of higher status, parallel to Tagalog 'kayo'. Enclitic; follows the predicate."
+      "notes": "Absolutive (ang-set) 2nd-person plural pronoun. Also used as a polite/respectful singular when addressing elders or people of higher status. Inherited from Proto-Philippine *kayú (< Proto-Malayo-Polynesian *iu < Proto-Austronesian *iSu) — cognate with Tagalog 'kayo', not borrowed from it. Attested in Bergaño's 1732 Vocabulario ('masaquit cu, masaquit cayo' contrasting 1sg vs 2pl; 'Manlacao cayo, go...'). Enclitic; follows the predicate."
     },
     {
       "id": "gram-la",
@@ -75,7 +75,7 @@
           "en": "The people sat on the chairs."
         }
       ],
-      "notes": "Absolutive (ang-set) 3rd-person plural enclitic pronoun. Corresponds to Tagalog 'sila'. Follows the predicate or number as an enclitic. This is the key pronoun needed to make sentences like 'Atlu la reng anak' fully parseable."
+      "notes": "Absolutive (ang-set) 3rd-person plural enclitic pronoun, clipped from the independent form 'ila'. Both continue Proto-Malayo-Polynesian *ida — Kapampangan 'la'/'ila' is actually the more conservative reflex of the shared ancestor; Tagalog's 'sila' is the innovated form (linker 'si-' + 'ila'), not the other way around, so 'la' sounding unlike Tagalog is expected, not a red flag. The related ergative 3pl 'da' is directly attested in Bergaño's 1732 Vocabulario ('Quebatan, quebatan da cami'). Follows the predicate or number as an enclitic. This is the key pronoun needed to make sentences like 'Atlu la reng anak' fully parseable."
     },
     {
       "id": "gram-kami",
@@ -100,7 +100,7 @@
           "en": "We are happy now!"
         }
       ],
-      "notes": "Absolutive (ang-set) 1st-person plural exclusive pronoun — 'we' not including the listener. Distinct from 'tamu' (we inclusive, already in dictionary). Some Kapampangan sources also use 'ke' as a reduced variant; 'kami' is the full standard form. Cognate with Tagalog 'kami'."
+      "notes": "Absolutive (ang-set) 1st-person plural exclusive pronoun — 'we' not including the listener. Distinct from 'tamu' (we inclusive, already in dictionary). Some Kapampangan sources also use 'ke' as a reduced variant; 'kami' is the full standard form. Inherited from Proto-Malayo-Polynesian/Proto-Austronesian *kami — cognate with Tagalog 'kami', independently inherited rather than borrowed. Attested in Bergaño's 1732 Vocabulario ('mascopna cami, we are already overcrowded'; 'Mengacapaitan cami, We were affected...')."
     },
     {
       "id": "gram-ing",
