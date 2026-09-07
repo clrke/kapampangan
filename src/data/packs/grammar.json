@@ -125,7 +125,7 @@
           "en": "My dog is white."
         }
       ],
-      "notes": "Singular absolutive (subject/topic) article — the Kapampangan equivalent of Tagalog 'ang' for singular nouns. Marks the topic of the sentence. Contrast with 'ning' (non-subject/genitive) and 'reng'/'ding' (plural subject). One of the most frequent words in Kapampangan."
+      "notes": "Singular absolutive (subject/topic) article — the Kapampangan equivalent of Tagalog 'ang' for singular nouns. Marks the topic of the sentence. Contrast with 'ning' (non-subject/genitive) and 'reng'/'ding' (plural subject). One of the most frequent words in Kapampangan. Attested in Forman's 1971 Kapampangan Grammar Notes ('ING /iŋ/, a very important relational particle' marking the topic)."
     },
     {
       "id": "gram-ning",
@@ -151,7 +151,7 @@
           "en": "The house of the wealthy person is big."
         }
       ],
-      "notes": "Singular non-subject (genitive/oblique) article — the Kapampangan equivalent of Tagalog 'ng'. Marks possessors, objects of action, and non-topic nouns. Contrast with 'ing' (subject/topic article). Some sources also describe it as the genitive article."
+      "notes": "Singular non-subject (genitive/oblique) article — the Kapampangan equivalent of Tagalog 'ng'. Marks possessors, objects of action, and non-topic nouns. Contrast with 'ing' (subject/topic article). Attested in Forman 1971 ('NING marked noun phrases... occur as attributes to noun heads... as agents... where the agent is not the focused element', e.g. 'pámialúngan ning wáli ku' = 'my little brother's toy')."
     },
     {
       "id": "gram-reng",
@@ -176,7 +176,7 @@
           "en": "My siblings are going to the market."
         }
       ],
-      "notes": "Plural absolutive (subject/topic) article. A phonological sandhi variant of 'ding' — 'ding' is used when the preceding word ends in a vowel, while 'reng' (from 'ring'/'reng') is used after consonants, though the two are often used interchangeably in modern speech. Corresponds to Tagalog 'ang mga'. Critical for pluralizing topic nouns."
+      "notes": "Plural absolutive (subject/topic) article. A phonological sandhi variant of 'ding' — 'ding' is used when the preceding word ends in a vowel, while 'reng' (from 'ring'/'reng') is used after consonants, though the two are often used interchangeably in modern speech. Corresponds to Tagalog 'ang mga'. Critical for pluralizing topic nouns. Attested in Forman 1971 ('RING and DING apparently vary freely with RENG and DENG; no difference of meaning has been found')."
     },
     {
       "id": "gram-ding",
@@ -201,7 +201,7 @@
           "en": "The children are speaking."
         }
       ],
-      "notes": "Plural absolutive (subject/topic) article, the base form alongside 'reng'. Traditionally 'ding' follows vowel-final words and 'reng' follows consonant-final words (sandhi rule), but the two are often used interchangeably in contemporary Kapampangan. Both mean 'the' (plural). See also 'reng'."
+      "notes": "Plural absolutive (subject/topic) article, the base form alongside 'reng'. Traditionally 'ding' follows vowel-final words and 'reng' follows consonant-final words (sandhi rule), but the two are often used interchangeably in contemporary Kapampangan. Both mean 'the' (plural). See also 'reng'. Attested in Forman 1971 ('RING or DING for the common noun phrases' as plural topic markers)."
     },
     {
       "id": "gram-deng",
@@ -226,7 +226,7 @@
           "en": "Who are your friends?"
         }
       ],
-      "notes": "Plural non-subject (oblique/genitive) article, corresponding to Tagalog 'ng mga'. Used when the plural noun is not the topic of the sentence — e.g., as an object or possessor. Contrast with 'reng'/'ding' (plural subject articles). Attested in grammar descriptions of Kapampangan."
+      "notes": "Plural non-subject (oblique/genitive) article, corresponding to Tagalog 'ng mga'. Used when the plural noun is not the topic of the sentence — e.g., as an object or possessor. Contrast with 'reng'/'ding' (plural subject articles). Attested in Forman 1971's case-marker table, listed as the free variant of RENG in the plural oblique slot."
     },
     {
       "id": "gram-da",
@@ -252,7 +252,7 @@
           "en": "Their house is big."
         }
       ],
-      "notes": "3rd-person plural genitive/non-subject enclitic pronoun — 'their' or 'by them'. Corresponds to Tagalog 'nila'. Not to be confused with the subject pronoun 'la' (they). Attested in existing pack examples: 'Sero ing bilang da' (numbers pack)."
+      "notes": "3rd-person plural genitive/non-subject enclitic pronoun — 'their' or 'by them'. Corresponds to Tagalog 'nila'. Not to be confused with the subject pronoun 'la' (they). Attested in Kitano's (2011) pronominal-clitic paradigm table (3PL ergative 'da/ra') and kaikki.org's Kapampangan entry ('ergative...third-person plural pronoun: they', < Proto-Malayo-Polynesian *ni ida)."
     },
     {
       "id": "gram-a",
@@ -272,7 +272,7 @@
           "en": "I have one child."
         }
       ],
-      "notes": "The linker 'a' follows a word ending in a consonant. After a vowel, use '-ng' (suffix): 'bayu' → 'bayung tau' (new person). Equivalent to Tagalog 'na' or the '-ng' linker."
+      "notes": "The linker 'a' follows a word ending in a consonant. After a vowel, use '-ng' (suffix): 'bayu' → 'bayung tau' (new person). Equivalent to Tagalog 'na' or the '-ng' linker. Attested in Forman 1971 ('A occurs after a head word which ends in a consonant, -ng occurs after a head word which ends in a vowel', e.g. 'masantíng a balé' = 'an attractive house')."
     },
     {
       "id": "gram-ko",
@@ -294,7 +294,7 @@
           "en": "I am already full."
         }
       ],
-      "notes": "Pre-vocalic allomorph of 'ku' — used in the same positions (after predicate as subject enclitic, or possessive) but by many speakers interchangeably with 'ku'. 'Ko' is especially common before a pause or sentence-finally. Both 'ku' and 'ko' are correct Kapampangan; 'ko' is also the standard Tagalog 1sg genitive, which reinforces its frequency in modern speech."
+      "notes": "Pre-vocalic allomorph of 'ku' — used in the same positions (after predicate as subject enclitic, or possessive) but by many speakers interchangeably with 'ku'. 'Ko' is especially common before a pause or sentence-finally. Both 'ku' and 'ko' are correct Kapampangan; 'ko' is also the standard Tagalog 1sg genitive, which reinforces its frequency in modern speech. Attested as an alternative spelling of 'ku' in Wiktionary/kaikki.org's Kapampangan entry (including the older spelling 'co')."
     },
     {
       "id": "gram-mi",
@@ -315,7 +315,7 @@
           "en": "Our school is beautiful."
         }
       ],
-      "notes": "1st person plural exclusive genitive/absolutive enclitic — 'our (not yours)'. The possessive and topic form of 'kami'. Used after a noun: 'bale mi' (our house), 'anak mi' (our child). Contrast with 'tamu/ta' (we inclusive, including the listener)."
+      "notes": "1st person plural exclusive genitive/absolutive enclitic — 'our (not yours)'. The possessive and topic form of 'kami'. Used after a noun: 'bale mi' (our house), 'anak mi' (our child). Contrast with 'tamu/ta' (we inclusive, including the listener). Attested in Kitano's (2011) pronoun paradigm table (1st-person-exclusive ergative 'mi') and kaikki.org ('our (exclusive)/by us')."
     },
     {
       "id": "gram-kareni",
@@ -359,7 +359,7 @@
           "en": "The road there is rocky."
         }
       ],
-      "notes": "Distal locative adverb — 'there' (away from both speaker and listener). Functions as a sentence-final locative predicate complement. Part of the Kapampangan demonstrative locative set: 'keti' (here, proximal), 'keta' (there, distal), 'kareni' (here, relational). Equivalent to Tagalog 'doon'."
+      "notes": "Distal locative adverb — 'there' (away from both speaker and listener). Functions as a sentence-final locative predicate complement. Part of the Kapampangan demonstrative locative set: 'keti' (here, proximal), 'keta' (there, distal), 'kareni' (here, relational). Equivalent to Tagalog 'doon'. Attested in Bergaño's 1732 Vocabulario (spelled 'Queta', 13+ occurrences, e.g. 'Mangan la keta' = 'They will eat there')."
     },
     {
       "id": "gram-keti",
@@ -381,7 +381,7 @@
           "en": "Look at the people here."
         }
       ],
-      "notes": "Proximal locative adverb — 'here' (at this place). Used as a sentence-final locative complement. Part of the Kapampangan demonstrative locative set alongside 'keta' (there) and 'kareni' (here/from here). Equivalent to Tagalog 'dito'. Compare 'keni' (here — the oblique/dative locative used after 'king': 'king keni' = right here)."
+      "notes": "Proximal locative adverb — 'here' (at this place). Used as a sentence-final locative complement. Part of the Kapampangan demonstrative locative set alongside 'keta' (there) and 'kareni' (here/from here). Equivalent to Tagalog 'dito'. Compare 'keni' (here — the oblique/dative locative used after 'king': 'king keni' = right here). Attested in Bergaño's 1732 Vocabulario (spelled 'Queti' in period orthography, ~21 occurrences, e.g. 'Nun me casa queti' = 'if you could come here')."
     },
     {
       "id": "gram-at",
@@ -421,7 +421,7 @@
           "en": "Jose studies at school."
         }
       ],
-      "notes": "The Kapampangan personal article — used before proper names of people, equivalent to Tagalog 'si'. It marks the name as the topic of the sentence. 'Ing' is used before common nouns (thing/place); 'i' is used before personal names: 'i Elena', 'i Juan', 'i tatang ku' (my father)."
+      "notes": "The Kapampangan personal article — used before proper names of people, equivalent to Tagalog 'si'. It marks the name as the topic of the sentence. 'Ing' is used before common nouns (thing/place); 'i' is used before personal names: 'i Elena', 'i Juan', 'i tatang ku' (my father). Attested in Forman 1971, describing 'I' as the personal-name noun-phrase marker, the equivalent of 'ing' for proper names."
     },
     {
       "id": "gram-ati",
@@ -443,7 +443,7 @@
           "en": "Why are you here?"
         }
       ],
-      "notes": "Short/bare form of 'atin' — the existential predicate meaning 'there is' or 'to be at/present'. 'Atin' and 'ati' are used interchangeably by many speakers; 'ati' is more common as the bare predicate before a topic enclitic ('ati ka' = you are present), while 'atin' often precedes the noun phrase ('Atin ku kuwarta' = I have money). Contrast with 'atyu' (to be located, non-existential)."
+      "notes": "Short/bare form of 'atin' — the existential predicate meaning 'there is' or 'to be at/present'. 'Atin' and 'ati' are used interchangeably by many speakers; 'ati' is more common as the bare predicate before a topic enclitic ('ati ka' = you are present), while 'atin' often precedes the noun phrase ('Atin ku kuwarta' = I have money). Contrast with 'atyu' (to be located, non-existential). Attested directly in Bergaño's 1732 Vocabulario ('ATIN, or Tin. Adverb, there is, having, or possessing something')."
     },
     {
       "id": "gram-ring",
@@ -460,7 +460,7 @@
           "en": "I have two siblings."
         }
       ],
-      "notes": "Alternant/variant of 'reng' — the absolutive plural article. 'Reng' and 'ring' are allomorphs used interchangeably by many speakers; 'ring' is common before back-vowel or nasal-initial words. Both function identically as the plural topic/absolutive article, equivalent to Tagalog 'ang mga'."
+      "notes": "Alternant/variant of 'reng' — the absolutive plural article. 'Reng' and 'ring' are allomorphs used interchangeably by many speakers; 'ring' is common before back-vowel or nasal-initial words. Both function identically as the plural topic/absolutive article, equivalent to Tagalog 'ang mga'. Attested in Forman 1971, which names RING as one of the free-variant plural topic forms alongside DING/RENG/DENG."
     },
     {
       "id": "gram-yu",
@@ -504,7 +504,7 @@
           "en": "Close your mouth."
         }
       ],
-      "notes": "2sg non-actor/agent enclitic in object-focus or goal-focus constructions — marks 'you' as the actor when the sentence is not actor-focused. Follows the verb directly. Distinct from 'mu' (2sg genitive possessive: 'bale mu' = your house) and 'me' (2sg actor focus: 'Sara me' = you close it). All three — mo/mu/me — are 2sg forms for different grammatical roles."
+      "notes": "2sg non-actor/agent enclitic in object-focus or goal-focus constructions — marks 'you' as the actor when the sentence is not actor-focused. Follows the verb directly. Distinct from 'mu' (2sg genitive possessive: 'bale mu' = your house) and 'me' (2sg actor focus: 'Sara me' = you close it). All three — mo/mu/me — are 2sg forms for different grammatical roles. Attested as an alternative spelling of 'mu' in Wiktionary/kaikki.org's Kapampangan entry."
     },
     {
       "id": "gram-yan",
@@ -521,7 +521,7 @@
           "en": "Who is that child?"
         }
       ],
-      "notes": "Distal demonstrative pronoun — 'that (one near the listener)'. Used after the linker 'a' to identify a person or thing: 'ing tau a yan' (that person). Part of the demonstrative series: iti/ini (this), yan (that, near listener), ita (that, away from both). Shared form with Tagalog 'yan/iyan' but is a native Kapampangan demonstrative."
+      "notes": "Distal demonstrative pronoun — 'that (one near the listener)'. Used after the linker 'a' to identify a person or thing: 'ing tau a yan' (that person). Part of the demonstrative series: iti/ini (this), yan (that, near listener), ita (that, away from both). Shared form with Tagalog 'yan/iyan' but is a native Kapampangan demonstrative — attested in Bergaño's 1732 grammar (via Zorc's transcription), whose demonstrative paradigm gives 'iyang' (near-listener) as the direct ancestor of modern 'yan'/'iyan'."
     },
     {
       "id": "gram-ano",
@@ -583,7 +583,7 @@
           "en": "Let's wait for two hours."
         }
       ],
-      "notes": "Oblique plural article — marks a plural noun phrase as the oblique argument (direction, location, recipient, beneficiary). Formed from 'ka-' + 'ring' (plural absolutive). Contrast: 'king' (oblique singular, location/direction), 'ning' (genitive singular), 'karing' (oblique plural). Equivalent to Tagalog 'sa mga'."
+      "notes": "Oblique plural article — marks a plural noun phrase as the oblique argument (direction, location, recipient, beneficiary). Formed from 'ka-' + 'ring' (plural absolutive). Contrast: 'king' (oblique singular, location/direction), 'ning' (genitive singular), 'karing' (oblique plural). Equivalent to Tagalog 'sa mga'. Attested in McFarland's (SIL) description of Philippine-language deictic/oblique pronoun systems, citing 'karing/kareng' as the Kapampangan oblique plural marker."
     },
     {
       "id": "gram-kung",
@@ -648,7 +648,7 @@
           "en": "The two of us have work today."
         }
       ],
-      "notes": "First-person dual inclusive pronoun — speaker plus exactly one other person. Equivalent to Tagalog 'tayong dalawa'. Distinct from 'tamu' (we inclusive, more than two) and 'kami' (we exclusive). Relatively rare in modern speech but important for completeness."
+      "notes": "First-person dual inclusive pronoun — speaker plus exactly one other person. Equivalent to Tagalog 'tayong dalawa'. Distinct from 'tamu' (we inclusive, more than two) and 'kami' (we exclusive). Relatively rare in modern speech but important for completeness. Attested directly in Bergaño's 1732 Vocabulario ('icata, cata or ta... we two, thou and I') and independently in Fukuda's academic Kapampangan pronoun table (PACLIC 24), which lists 'ikata/kata, ta' as the 1st-person dual."
     },
     {
       "id": "gram-kanaku",
@@ -670,7 +670,7 @@
           "en": "This is for me."
         }
       ],
-      "notes": "Oblique (prepositional) first-person singular pronoun. Used after prepositions like 'para' (for) and directional verbs. Equivalent to Tagalog 'sa akin'. Contrast with 'ku' (absolutive/genitive I/my)."
+      "notes": "Oblique (prepositional) first-person singular pronoun. Used after prepositions like 'para' (for) and directional verbs. Equivalent to Tagalog 'sa akin'. Contrast with 'ku' (absolutive/genitive I/my). Attested in Wiktionary/kaikki.org's Kapampangan entry (alt. forms 'kaku', 'kanako'; from kani- + aku, ultimately Proto-Austronesian *ku) — inherited, not a Tagalog borrowing despite the resemblance to Tagalog's 'kanya'-family. 'Kaku' is reportedly the more common colloquial variant."
     },
     {
       "id": "gram-sake",
@@ -735,7 +735,7 @@
           "en": "Pedro and the others are at the house."
         }
       ],
-      "notes": "Plural personal article marking a named person together with their associates ('X and company'). The d~/r~ variant 'di' is interchangeable; 'ring' and 'ding' are the same marker with the '-ng' linker attached before a following word."
+      "notes": "Plural personal article marking a named person together with their associates ('X and company'). The d~/r~ variant 'di' is interchangeable; 'ring' and 'ding' are the same marker with the '-ng' linker attached before a following word. Attested in Forman 1971, describing 'RI'/'DI' as the plural counterpart to singular personal marker 'I'."
     },
     {
       "id": "gram-kayi",
@@ -757,7 +757,7 @@
           "en": "I have a thingy for you."
         }
       ],
-      "notes": "A placeholder noun for a person or thing whose name is forgotten, unknown, or deliberately left unsaid — the Kapampangan equivalent of Tagalog 'kuwan' and English 'whatchamacallit'. Famously flexible: it can even be verbalized (e.g. 'kinayi'), so a whole sentence can run on 'kayi' alone. Do not confuse it with 'kayli' (left/direction). It often appears after the remote demonstrative in 'ketang kayi' = 'that whatchamacallit'."
+      "notes": "A placeholder noun for a person or thing whose name is forgotten, unknown, or deliberately left unsaid — the Kapampangan equivalent of Tagalog 'kuwan' and English 'whatchamacallit'. Famously flexible: it can even be verbalized (e.g. 'kinayi'), so a whole sentence can run on 'kayi' alone. Do not confuse it with 'kayli' (left/direction). It often appears after the remote demonstrative in 'ketang kayi' = 'that whatchamacallit'. Attested in Wiktionary/kaikki.org's Kapampangan entry, cognate with Remontado Agta 'kayi' — a distinct root from Tagalog's functionally similar 'kuwan', confirming native origin rather than borrowing."
     }
   ],
   "lessons": [
