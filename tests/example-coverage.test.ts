@@ -68,7 +68,7 @@ const KP_BACKLOG = [
   'keku',
   'kuwarta', 'labas', 'lagyan',
   'laro', 'linisan',
-  'lubu-lubu', 'lulusong', 'lumakad', 'lumalukbad', 'lumaluksad', 'lumwal', 'luto', 'lutuan',
+  'lubu-lubu', 'lulusong', 'lumakad', 'lumalukbad', 'lumaluksad', 'luto', 'lutuan',
   'mabilisan', 'magbayad', 'magbie', 'maging', 'magkayli',
   'magluto', 'magobra', 'magpakalugud', 'magsalita', 'maguimbal', 'magwanan', 'makapantag',
   'makaputi', 'makatua', 'makatuang', 'makilabas', 'makita', 'mako', 'makulit',

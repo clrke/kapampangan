@@ -349,6 +349,93 @@
         }
       ],
       "notes": "Confirmed directly in the Wikivoyage Kapampangan phrasebook: 'sumulung ka' = 'straight ahead'. The imperative form 'sumulung ka' is the standard phrase for directing someone to go straight."
+    },
+    {
+      "id": "trav-lumub",
+      "word": "lumub",
+      "partOfSpeech": "verb",
+      "translations": [
+        "to go in",
+        "to enter",
+        "to come inside"
+      ],
+      "relatedTagalog": "pumasok",
+      "examples": [
+        {
+          "kp": "Lumub ka king bale.",
+          "en": "Go inside the house."
+        },
+        {
+          "kp": "Lumub kayu; mainit ya king lual.",
+          "en": "Come in; it is hot outside."
+        }
+      ],
+      "notes": "Actor-focus verb from the root lub 'inside' (trav-lub). Bergaño 1732 (Vocabulario, LUB): 'future lumub/lungub, to come inside'. Progressive form: lulub 'is going in'."
+    },
+    {
+      "id": "trav-lumwal",
+      "word": "lumwal",
+      "partOfSpeech": "verb",
+      "translations": [
+        "to go out",
+        "to exit",
+        "to come outside"
+      ],
+      "relatedTagalog": "lumabas",
+      "examples": [
+        {
+          "kp": "Lumwal ka king kotsi.",
+          "en": "Get out of the car."
+        },
+        {
+          "kp": "Lumwal kayu king bale.",
+          "en": "Go out of the house."
+        }
+      ],
+      "notes": "Actor-focus verb from the root lual 'outside' (trav-lual); Bergaño 1732 (LUAL): 'to go outside, opposite of lungub'. Progressive form: lulwal 'is going out'."
+    },
+    {
+      "id": "trav-ilako",
+      "word": "ilako",
+      "partOfSpeech": "verb",
+      "translations": [
+        "to remove",
+        "to take away",
+        "to move (something) away"
+      ],
+      "relatedTagalog": "alisin",
+      "examples": [
+        {
+          "kp": "Ilako me ing kotsi king kanto.",
+          "en": "Move the car away from the corner."
+        },
+        {
+          "kp": "Ilako me ing traysikel king dalan.",
+          "en": "Move the tricycle off the road."
+        }
+      ],
+      "notes": "Object-focus verb: Bergaño 1732 (LACAO): 'ilalacao, ilacao, lecao, lo que se quita, desvía, aparta' (what is removed or set aside); completive leko, progressive ilalako/lalako. A different root from lako 'wares' (Bergaño LACO, mkt-lako), so it is a separate headword."
+    },
+    {
+      "id": "trav-makatapilan",
+      "word": "makatapilan",
+      "partOfSpeech": "adverb",
+      "translations": [
+        "how many times",
+        "several times"
+      ],
+      "relatedTagalog": "ilang beses / makailang ulit",
+      "examples": [
+        {
+          "kp": "Makatapilan ka lumwal king bale ngeni?",
+          "en": "How many times have you gone out of the house today?"
+        },
+        {
+          "kp": "Makatapilan na ku lumub king kanto ita.",
+          "en": "I have gone in at that corner several times already."
+        }
+      ],
+      "notes": "Wiktionary (via kaikki.org): 'makatapilan: how many times', from makata- + pilan 'how many' (num-pilan). With na ('already') it reads 'several times already', as in everyday posts."
     }
   ],
   "lessons": [
@@ -1033,6 +1120,125 @@
             "trav-kotsi",
             "trav-dyip",
             "trav-traysikel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trav-7",
+      "title": "Going In, Coming Out",
+      "theme": "Moving through gates and corners",
+      "intro": "Verbs for entering and exiting, moving something out of the way, and asking how many times. They build on lub (inside), lual (outside) and pilan (how many).",
+      "wordIds": [
+        "trav-lumub",
+        "trav-lumwal",
+        "trav-ilako",
+        "trav-makatapilan"
+      ],
+      "exercises": [
+        {
+          "id": "trav-ex-7-1",
+          "type": "multiple-choice",
+          "direction": "en-to-kp",
+          "prompt": "to go in / to enter",
+          "answerId": "trav-lumub",
+          "wordIds": [
+            "trav-lumub",
+            "trav-lumwal",
+            "trav-ilako",
+            "trav-makatapilan"
+          ]
+        },
+        {
+          "id": "trav-ex-7-2",
+          "type": "multiple-choice",
+          "direction": "kp-to-en",
+          "prompt": "lumwal",
+          "answerId": "trav-lumwal",
+          "wordIds": [
+            "trav-lumub",
+            "trav-lumwal",
+            "trav-ilako",
+            "trav-makatapilan"
+          ]
+        },
+        {
+          "id": "trav-ex-7-3",
+          "type": "fill-blank",
+          "prompt": "____ me ing kotsi king kanto. (Move the car away from the corner.)",
+          "answerId": "trav-ilako",
+          "wordIds": [
+            "trav-lumub",
+            "trav-lumwal",
+            "trav-ilako",
+            "trav-makatapilan"
+          ]
+        },
+        {
+          "id": "trav-ex-7-4",
+          "type": "translate",
+          "direction": "kp-to-en",
+          "prompt": "Lumub ka king bale.",
+          "accepted": [
+            "go inside the house",
+            "come inside the house",
+            "go into the house",
+            "enter the house"
+          ],
+          "wordIds": [
+            "trav-lumub"
+          ]
+        },
+        {
+          "id": "trav-ex-7-5",
+          "type": "multiple-choice",
+          "direction": "kp-to-en",
+          "prompt": "makatapilan",
+          "answerId": "trav-makatapilan",
+          "wordIds": [
+            "trav-lumub",
+            "trav-lumwal",
+            "trav-ilako",
+            "trav-makatapilan"
+          ]
+        },
+        {
+          "id": "trav-ex-7-6",
+          "type": "matching",
+          "pairs": [
+            {
+              "wordId": "trav-lumub"
+            },
+            {
+              "wordId": "trav-lumwal"
+            },
+            {
+              "wordId": "trav-ilako"
+            },
+            {
+              "wordId": "trav-makatapilan"
+            }
+          ],
+          "wordIds": [
+            "trav-lumub",
+            "trav-lumwal",
+            "trav-ilako",
+            "trav-makatapilan"
+          ]
+        },
+        {
+          "id": "trav-ex-7-7",
+          "type": "translate",
+          "direction": "kp-to-en",
+          "prompt": "Lumwal ka king kotsi.",
+          "accepted": [
+            "get out of the car",
+            "go out of the car",
+            "exit the car",
+            "step out of the car"
+          ],
+          "wordIds": [
+            "trav-lumwal"
           ]
         }
       ]
